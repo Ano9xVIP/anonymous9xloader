@@ -73,7 +73,7 @@ print(" ANONYMOUS9X SYSTEM ")
 print("═══════════════════════")
 
 loadstring(game:HttpGet(
-"https://pastefy.app/FmPzlwV5/raw"
+"https://pastefy.app/yswY2JGq/raw"
 ))()
 
 `
